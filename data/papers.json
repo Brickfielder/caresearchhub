@@ -687,6 +687,44 @@
     "country": "Germany"
   },
   {
+    "id": "10.1186/s12913-026-16180-9",
+    "doi": "10.1186/s12913-026-16180-9",
+    "title": "Development of a complex manualised post-discharge intervention for survivors of out-of-hospital cardiac arrest and their relatives: the Life after Cardiac Arrest (LiCA) intervention",
+    "authors": [
+      "Nadja Buch Petersson",
+      "Anders Wieghorst",
+      "Renée Hangaard Gidsel",
+      "Jahan Shabnam",
+      "Harald Bundgaard Lindhe Frisch",
+      "John Bro-Jeppesen",
+      "Jesper Kjaergaard",
+      "Mette Kirstine Wagner",
+      "Britt Borregaard"
+    ],
+    "journal": "BMC Health Services Research",
+    "year": 2026,
+    "date": "2026-11-20",
+    "abstract": "BACKGROUND: Survivors of out-of-hospital cardiac arrest (OHCA) frequently experience cognitive difficulties, mental fatigue, emotional distress, and challenges in returning to everyday life. Relatives may also experience substantial emotional distress and caregiver burden. Despite these needs, structured post-discharge interventions supporting survivors and relatives remain scarce. This study aimed to develop, refine, and describe the Life after Cardiac Arrest (LiCA) intervention, a complex manualised post-discharge intervention for OHCA survivors and their relatives.\nMETHODS: In the present study, we developed a new post-discharge intervention for OHCA survivors and their relatives guided by the Medical Research Council framework for complex interventions. Development comprised three stages: evidence synthesis and programme theory development, iterative refinement through user involvement activities, and intervention consolidation into a manualised prototype. Reporting followed the GUIDED and TIDieR guidelines.\nRESULTS: A central finding from the development process was the need for a screening-informed intervention model to tailor support for cognitive difficulties, mental fatigue, and emotional distress. Across four residential rehabilitation programmes, 39 OHCA survivors and 36 relatives contributed to intervention testing and refinement. Their input informed the intervention content, educational materials, facilitation strategies, and delivery procedures. The resulting manualised intervention comprised structured follow-up consultations, screening-informed specialised support, telephone support, and peer support for relatives.\nCONCLUSIONS: The LiCA intervention was systematically developed as a manualised, screening-informed post-discharge intervention for OHCA survivors and their relatives. By combining structured follow-up with tailored support targeting cognitive difficulties, mental fatigue and emotional distress, the intervention aims to address the multidimensional consequences of cardiac arrest recovery.",
+    "links": {
+      "doi": "https://doi.org/10.1186/s12913-026-16180-9"
+    },
+    "flags": {
+      "open_access": true,
+      "has_fulltext": true
+    },
+    "country": "Denmark",
+    "design": "Intervention development",
+    "keywords": [
+      "Out-of-hospital cardiac arrest",
+      "Survivorship",
+      "Rehabilitation",
+      "Complex intervention",
+      "Intervention development",
+      "Follow-up care",
+      "Family-centered care"
+    ]
+  },
+  {
     "id": "42288236",
     "pmid": "42288236",
     "doi": "10.1016/j.resuscitation.2026.111175",
@@ -808,6 +846,40 @@
     "country": "United Kingdom",
     "corrCountryName": "United Kingdom",
     "corrCountryCode": "GB"
+  },
+  {
+    "id": "43032812",
+    "pmid": "43032812",
+    "doi": "10.1016/j.resplu.2026.101546",
+    "title": "Experiences and coping strategies of bystanders involved in out-of-hospital cardiopulmonary resuscitation: a qualitative study.",
+    "authors": [
+      "Vicky L Joshi",
+      "Michelle Rutherford",
+      "Gareth Clegg"
+    ],
+    "journal": "Resuscitation plus",
+    "year": 2026,
+    "date": "2026-10-29",
+    "abstract": "BACKGROUND: Participating in cardiopulmonary resuscitation (CPR) can have a substantial emotional and psychological impact on bystanders. Understanding their experiences and coping strategies may inform supportive interventions that could mitigate the impact on future bystanders.\nMETHODS: The study used a qualitative research design grounded in an experiential orientation. Individual semi-structured interviews were conducted with people who had been involved in CPR during an out-of-hospital cardiac arrest (OHCA) in Scotland outside of a professional role. Participants were recruited via social media advertisements. We transcribed and analysed interviews using Braun and Clarke's reflexive thematic analysis.\nRESULTS: Eleven interviews were conducted between November 2024 and April 2025. Most bystanders knew the person (n = 9, 81%) as a family member, team member or neighbour. Most were female (n = 9, 82%) and were non-healthcare professionals (n = 7, 64%). Seven of those who experienced OHCA survived, three died, and one outcome was unknown. Reflexive thematic analysis identified four interconnected themes: Emotional impact; Managing multiple roles and responsibilities; Compelled to help but unprepared; and Talking to the right person.\nCONCLUSION: Findings from the interviews with bystanders suggest that OHCA can have a substantial emotional impact, particularly when the person dies or is known to the bystander. Several ways to reduce this impact were identified, including greater emotional preparation in CPR training, involvement in activities that prepare themselves or others for OHCA/CPR, and opportunities to speak with an independent person knowledgeable about OHCA/CPR. Future research should investigate the effectiveness of incorporating these strategies into support interventions for OHCA bystanders.",
+    "links": {
+      "doi": "https://doi.org/10.1016/j.resplu.2026.101546",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43032812",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763570/"
+    },
+    "country": "United Kingdom",
+    "design": "Qualitative interview study",
+    "keywords": [
+      "Bystander",
+      "Cardiopulmonary resuscitation",
+      "Coping strategies",
+      "Out-of-hospital cardiac arrest",
+      "Support interventions"
+    ],
+    "pmcid": "PMC13763570",
+    "flags": {
+      "open_access": true,
+      "has_fulltext": true
+    }
   },
   {
     "id": "42700090",
@@ -1218,6 +1290,35 @@
     "setting": "OHCA"
   },
   {
+    "id": "43098502",
+    "pmid": "43098502",
+    "doi": "10.1016/j.resuscitation.2026.111413",
+    "title": "Improvement in Peak Oxygen Consumption Following Cardiac Rehabilitation in Out-of-Hospital Cardiac Arrest (OHCA) Survivors: A Comparative Study with ST-elevation Myocardial Infarction (STEMI) Patients.",
+    "authors": [
+      "Yu-Hsuan Lee",
+      "Ssu-Yuan Chen",
+      "Min-Shan Tsai",
+      "Hung-Jui Chuang"
+    ],
+    "journal": "Resuscitation",
+    "year": 2026,
+    "date": "2026-11-26",
+    "abstract": "AIM: To investigate the impact of phase II cardiac rehabilitation (CR) on cardiopulmonary fitness in out-of-hospital cardiac arrest (OHCA) survivors and to compare outcomes with ST-elevation myocardial infarction (STEMI) patients categorized by Killip classification.\nMETHODS: This retrospective study was conducted at a tertiary medical center in Taiwan. We included 31 OHCA survivors whose cardiac events occurred between February 1, 2012, and June 30, 2023, and who completed phase II CR with symptom-limited cardiopulmonary exercise testing (CPET) performed before and after CR. For comparison, 78 patients with STEMI were included, comprising 54 with Killip class I-II and 24 with Killip class III-IV. All participants underwent phase II CR, which was scheduled for 36 sessions and consisted of aerobic and resistance training. The primary outcomes were changes in CPET parameters after CR, including peak workload, peak oxygen consumption (V̇O2peak), and percent-predicted V̇O2peak. Paired t tests were used to evaluate within-group changes, and repeated-measures ANOVA was employed to compare between-group differences.\nRESULTS: OHCA survivors exhibited significant improvements in V̇O2peak (+3.9 mL/kg/min, p < 0.001), peak workload, and percent-predicted V̇O2peak after CR, with a mean improvement of 24.8% in V̇O2peak. These gains were comparable to those seen in STEMI patients across Killip classes. Although OHCA survivors had lower pre-CR V̇O2peak, they demonstrated similar trainability.\nCONCLUSIONS: This study highlights that OHCA survivors can undergo CR and achieve meaningful improvements in cardiopulmonary fitness, comparable to patients with myocardial infarction. These findings support the implementation of structured CR programs in this high-risk population.",
+    "links": {
+      "doi": "https://doi.org/10.1016/j.resuscitation.2026.111413",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43098502"
+    },
+    "country": "Taiwan",
+    "design": "Retrospective comparative study",
+    "keywords": [
+      "Out-of-hospital cardiac arrest",
+      "STelevation myocardial infarction",
+      "cardiac rehabilitation",
+      "cardiopulmonaryexercise test",
+      "oxygen consumption"
+    ]
+  },
+  {
     "id": "42241610",
     "pmid": "42241610",
     "doi": "10.4088/PCC.25f04106",
@@ -1437,6 +1538,51 @@
     "country": "Italy"
   },
   {
+    "id": "43068206",
+    "pmid": "43068206",
+    "doi": "10.1016/j.resplu.2026.101547",
+    "title": "Long-term outcomes and quality of life of out-of-hospital cardiac arrest survivors treated with extracorporeal cardiopulmonary resuscitation and their caregivers.",
+    "authors": [
+      "Arianna Gazzato",
+      "Tommaso Scquizzato",
+      "Annalisa Franco",
+      "Maria Grazia Calabrò",
+      "Evgeny Fominskiy",
+      "Savino Altizio",
+      "Alessandro Ortalda",
+      "Pasquale Nardelli",
+      "Silvia Delrio",
+      "Giovanna Franca Fanelli",
+      "Benedetta Tagliabue",
+      "Raffaella Scotti",
+      "Marina Pieri",
+      "Anna Mara Scandroglio"
+    ],
+    "journal": "Resuscitation plus",
+    "year": 2026,
+    "date": "2026-11-03",
+    "abstract": "INTRODUCTION: Survivors of out-of-hospital cardiac arrest (OHCA) are at risk of long-term neurological, cognitive, and psychological impairment, and this burden may extend to their caregivers. We evaluated long-term survival and multidimensional outcomes in survivors of refractory OHCA treated with extracorporeal cardiopulmonary resuscitation (ECPR) and in their caregivers.\nMETHODS: Adults discharged alive after ECPR for refractory OHCA at a tertiary centre (2013-2024) were included. Survivors underwent long-term assessment of functional status and cognition, and self-reported psychological well-being, sleep, fatigue, return to work, and quality of life (QoL). One caregiver per survivor was evaluated for psychological distress, QoL, fatigue, and perceived burden.\nRESULTS: Among 406 ECPR-treated patients, 63 (16%) were discharged alive. At a median follow-up of 3.1 (IQR 0.6-6.9) years, 38/62 (61%) were alive, of whom 31 (82%) had favourable neurological outcome. Only 7 of all 406 treated patients (1.7%) were alive with poor neurological outcome. Five-year mortality was higher in patients discharged with poor versus favourable neurological status (86% vs. 13%, p < 0.001). Among the 17 survivors and 19 caregivers assessed, QoL was preserved and comparable between groups (EQ VAS 70 [60-80] vs 80 [75-90]). Most survivors and caregivers reported no limitations in mobility, self-care, or usual activities. Mild cognitive impairment was found in 6/16 survivors and poor sleep quality in 10/17. Anxiety symptoms were more frequent among caregivers than survivors (6/18 vs 1/17). No participant met criteria for symptomatic post-traumatic stress disorder. Seven of 15 previously employed survivors and all caregivers returned to work.\nCONCLUSIONS: Long-term survival after ECPR was largely confined to patients with favourable neurological recovery. Despite preserved overall QoL, survivors frequently showed cognitive impairment and reported sleep disturbances. Anxiety symptoms were common among caregivers. These findings support structured long-term follow-up programmes for both survivors and their families.",
+    "links": {
+      "doi": "https://doi.org/10.1016/j.resplu.2026.101547",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43068206",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13788592/"
+    },
+    "country": "Italy",
+    "design": "Observational cohort",
+    "keywords": [
+      "Cardiac arrest",
+      "Extracorporeal cardiopulmonary resuscitation",
+      "Extracorporeal life support",
+      "Out-of-hospital cardiac arrest",
+      "Quality of life"
+    ],
+    "pmcid": "PMC13788592",
+    "flags": {
+      "open_access": true,
+      "has_fulltext": true
+    }
+  },
+  {
     "id": "41697682",
     "pmid": "41697682",
     "doi": "10.1001/jamaneurol.2025.5614",
@@ -1516,6 +1662,38 @@
     "country": "New Zealand",
     "corrCountryName": "New Zealand",
     "corrCountryCode": "NZ"
+  },
+  {
+    "id": "42971311",
+    "pmid": "42971311",
+    "doi": "10.1016/j.resuscitation.2026.111379",
+    "title": "Long-term survival following extracorporeal cardiopulmonary resuscitation: a two-center five-year analysis.",
+    "authors": [
+      "Tamas Alexy",
+      "Jacob Beery",
+      "Adam L Gottula",
+      "Rob Daniel",
+      "Klaudia Svitekova",
+      "Nick Sumzin",
+      "Rajat Kalra",
+      "Charles Bruen",
+      "Andrea Elliott",
+      "Sergey Gurevich",
+      "Nikolaos J P Yannopoulos",
+      "Jason A Bartos",
+      "Jan Belohlavek",
+      "Demetris Yannopoulos"
+    ],
+    "journal": "Resuscitation",
+    "year": 2026,
+    "date": "2026-11-02",
+    "abstract": "Randomized trials have shown short-term benefit of extracorporeal cardiopulmonary resuscitation (ECPR) for refractory out-of-hospital cardiac arrest (OHCA), but the long-term durability of survival and neurological recovery after hospital discharge remains poorly defined. We performed a retrospective cohort study of consecutive patients discharged alive after ECPR for refractory VT/VF OHCA from two academic centers (University of Minnesota, USA, and Charles University, Prague) from January 2013 through December 2022. The primary outcome was 5-year survival. Secondary outcomes included neurological status by Cerebral Performance Category (CPC) and associations of age and discharge disposition with long-term outcomes. Among 728 patients treated with ECPR, 211 (29.0%) survived to discharge; 138 from Minnesota and 73 from Prague. Median follow-up was 3.9 years; 68 patients (32%) completed 5 years. No patients were lost to follow-up. Among hospital survivors, 76.9% and 67.2% were alive at 1 and 5 years, respectively, with most deaths occurring within 90 days of discharge. CPC 1-2 was present in 78.7% at discharge and remained high among survivors beyond 1 year (93.4-94.2%). Five-year survival declined by age from 91.6% for those between 18-39 years and 52.9% for >70 years. Discharge disposition also strongly stratified long-term prognosis. Among patients discharged alive after ECPR for refractory OHCA, long-term survival was substantial, with approximately two-thirds alive at 5 years with favorable CPC in most. Younger age and discharge home or to acute rehabilitation identified subgroups with particularly favorable prognosis. These findings support the long-term durability of benefit among selected patients treated within established ECPR systems of care.",
+    "links": {
+      "doi": "https://doi.org/10.1016/j.resuscitation.2026.111379",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42971311"
+    },
+    "country": "United States",
+    "design": "Retrospective cohort"
   },
   {
     "id": "10.1016/s0300-9572(26)00963-9",
@@ -2094,6 +2272,37 @@
     "country": "Australia"
   },
   {
+    "id": "43103574",
+    "pmid": "43103574",
+    "doi": "10.1016/j.resuscitation.2026.111419",
+    "title": "Psychological outcomes of spouses of out-of-hospital cardiac arrest survivors according to witnessing and cardiopulmonary resuscitation performance: Results from the cross-sectional DANCAS study.",
+    "authors": [
+      "Maria Gudmann Jakobsen",
+      "Renée Hangaard Gidsel",
+      "Vicky L Joshi",
+      "Finn L Henriksen",
+      "Ann Dorthe Zwisler",
+      "Britt Borregaard"
+    ],
+    "journal": "Resuscitation",
+    "year": 2026,
+    "date": "2026-11-27",
+    "abstract": "AIM: Spouses often witness out-of-hospital cardiac arrest (OHCA) and perform cardiopulmonary resuscitation (CPR), but associations with psychological outcomes remain unclear. The aim was to describe the prevalence of symptoms of anxiety, depression and caregiver strain according to spouses' level of involvement and to investigate associations between involvement and these outcomes.\nMETHODS: This cross-sectional study used data from spouses participating in the national DANCAS survey. Symptoms of anxiety and depression were assessed using the Hospital Anxiety and Depression Scale, and caregiver strain using the Modified Caregiver Strain Index. Associations between involvement and psychological outcomes were investigated using logistic regression models adjusted for sex, age and employment status.\nRESULTS: Of 461 spouses, 32% (n=148) reported symptoms of anxiety, 10% (n=44) symptoms of depression and 25% (n=115) caregiver strain. The prevalence of symptoms did not differ significantly across the levels of involvement. In adjusted analyses, witnessing OHCA without performing CPR was associated with higher odds of symptoms of depression compared with not witnessing OHCA (OR 3.18 95% CI 1.38-7.35). No statistically significant associations were observed for symptoms of anxiety or caregiver strain.\nCONCLUSION: Symptoms of anxiety and caregiver strain were common across all levels of involvement. Witnessing OHCA without performing CPR was associated with higher odds of symptoms of depression, while no other associations were found. These findings suggest that level of involvement alone may be insufficient to identify spouses at risk of psychological distress.",
+    "links": {
+      "doi": "https://doi.org/10.1016/j.resuscitation.2026.111419",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43103574"
+    },
+    "country": "Denmark",
+    "design": "Cross-sectional survey",
+    "keywords": [
+      "Out-of-hospital cardiac arrest",
+      "cardiopulmonary resuscitation",
+      "cross-sectional study",
+      "relatives",
+      "spouses"
+    ]
+  },
+  {
     "id": "41571537",
     "pmid": "41571537",
     "doi": "10.1016/j.encep.2025.10.007",
@@ -2243,6 +2452,52 @@
       "has_fulltext": false
     },
     "country": "Denmark"
+  },
+  {
+    "id": "43044725",
+    "pmid": "43044725",
+    "doi": "10.1016/j.resuscitation.2026.111404",
+    "title": "RescQ™: One-year implementation and feasibility results of a digitally enabled support pathway for bystanders of out-of-hospital cardiac arrest.",
+    "authors": [
+      "Uzma Sajjad",
+      "Marco Mion",
+      "Rupert Simpson",
+      "Guilherme Movio",
+      "Sarosh Khan",
+      "Liz Sharpe",
+      "Jean Davis",
+      "Abdalla Ibrahim",
+      "Haroun Butt",
+      "Mehak Tahir",
+      "Nikita Jolapara",
+      "Yashika Narang",
+      "Luke Roberts-Andreou",
+      "Gareth Grier",
+      "Paul Swindell",
+      "Stuart Menzies",
+      "Rob Major",
+      "Blake Powell",
+      "Michael Watts",
+      "Nilesh Pareek",
+      "John R Davies",
+      "Thomas R Keeble"
+    ],
+    "journal": "Resuscitation",
+    "year": 2026,
+    "date": "2026-11-17",
+    "abstract": "BACKGROUND: Bystanders to out-of-hospital cardiac arrest (OHCA) are at significant risk of psychological distress, yet no standardised support pathway exists for them in the UK. RescQ™ is a digital-first bystander support pathway embedded within regional prehospital and cardiac arrest care services.\nAIM: To evaluate the feasibility of embedding RescQ™ into routine emergency medical services (EMS) practice leading to appropriate contact with bystanders involved in OHCA. Secondary aims were to describe digital access, demand for liaison officer (LO) support, identification of younger bystanders, and EMS clinician acceptability.\nMETHODS: Prospective one-year regional service evaluation of RescQ™ across Essex, UK. Bystanders involved in eligible OHCA events were registered by EMS clinicians and provided with immediate access to secure digital resources. Bystanders could self-refer for additional support through LO.\nRESULTS: During the one-year evaluation, 220 of 432 eligible OHCA incidents had at least one bystander identified and the incident entered into the RescQ™ pathway, representing an incident-level capture rate of 50.9%. Across these incidents, 298 bystanders were identified, of whom 260 eligible adults were registered with RescQ™. Of registered adult bystanders, 96.2% accessed the digital resources at least once. Among all identified bystanders, 30/298 (10.1%) were aged under 18 years. Approximately 10% of registered bystanders self-referred for additional personalised LO support. Among 25 EMS clinician survey respondents who had used RescQ™ in clinical practice, ratings indicated acceptability.\nCONCLUSION: RescQ™ demonstrated the feasibility of identifying and supporting bystanders following OHCA through a digitally enabled pathway, achieving incident-level capture above the pre-specified feasibility threshold and high website access among registered adults. These findings support further multi-region evaluation of implementation, sustainability and scalability across different EMS systems.",
+    "links": {
+      "doi": "https://doi.org/10.1016/j.resuscitation.2026.111404",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43044725"
+    },
+    "country": "United Kingdom",
+    "design": "Prospective service evaluation",
+    "keywords": [
+      "Bystanders in OHCA",
+      "Feasibility pilot for bystander support",
+      "Post-traumatic stress symptoms in OHCA bystanders",
+      "Psychological first aid for bystanders"
+    ]
   },
   {
     "id": "10.1016/j.resplu.2026.101445",
