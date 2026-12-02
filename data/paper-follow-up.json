@@ -1,0 +1,1684 @@
+{
+  "10.1016/j.ccrj.2026.100212": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ],
+    "context": "TAME follow-up"
+  },
+  "10.1016/j.resplu.2025.101179": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ],
+    "context": "after hospital discharge"
+  },
+  "10.1016/j.resplu.2025.101200": {
+    "timepoints": [
+      {
+        "value": 30,
+        "unit": "day"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "10.1016/j.resplu.2025.101209": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "10.1016/j.resuscitation.2026.111150": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ]
+  },
+  "10.1016/j.resuscitation.2026.111165": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "10.1016/s0300-9572(25)00554-4": {
+    "timepoints": [
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ]
+  },
+  "10.1016/s0300-9572(26)00963-9": {
+    "timepoints": [
+      {
+        "value": 7,
+        "unit": "month"
+      },
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "10.1111/ncn3.12512": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      },
+      {
+        "value": 3,
+        "unit": "year",
+        "through": 13
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "10.1161/circ.148.suppl_1.12724": {
+    "timepoints": [
+      {
+        "value": 15,
+        "unit": "year",
+        "through": 20
+      }
+    ],
+    "context": "longest reported group"
+  },
+  "10.1161/circ.148.suppl_1.159": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      },
+      {
+        "value": 18,
+        "unit": "month"
+      },
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ]
+  },
+  "10.1161/circ.148.suppl_1.286": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month"
+      }
+    ],
+    "context": "after hospital discharge"
+  },
+  "10.1161/circ.152.suppl_3.sat903": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month",
+        "through": 12
+      }
+    ],
+    "context": "after hospital discharge"
+  },
+  "10.1186/s12910-026-01584-3": {
+    "timepoints": [
+      {
+        "value": 48,
+        "unit": "day"
+      }
+    ],
+    "context": "median time to interview"
+  },
+  "10.1186/s12913-026-15317-0": {
+    "timepoints": [
+      {
+        "value": 7.71,
+        "unit": "year"
+      }
+    ],
+    "context": "mean time since cardiac arrest"
+  },
+  "10.22514/sv.2022.014": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month"
+      },
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ],
+    "context": "disability follow-up after discharge"
+  },
+  "10.54103/2282-0930/32081": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month"
+      },
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "30586654": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after hospital discharge"
+  },
+  "31246109": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ]
+  },
+  "31464818": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "31539607": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "31664859": {
+    "timepoints": [
+      {
+        "value": 2.1,
+        "unit": "month"
+      }
+    ],
+    "context": "approximately, after cardiac arrest"
+  },
+  "31678408": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after ICU discharge"
+  },
+  "31771619": {
+    "timepoints": [
+      {
+        "value": 2,
+        "unit": "year"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "31857141": {
+    "timepoints": [
+      {
+        "value": 30,
+        "unit": "day"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "31887365": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 12
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "32043140": {
+    "timepoints": [
+      {
+        "value": 13,
+        "unit": "month"
+      }
+    ],
+    "context": "after hospital discharge"
+  },
+  "32169605": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "32276001": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ]
+  },
+  "32294490": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 6
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "32695428": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month"
+      }
+    ],
+    "context": "approximately, after bereavement"
+  },
+  "32702410": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      },
+      {
+        "value": 18,
+        "unit": "month"
+      }
+    ]
+  },
+  "32994252": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "33028221": {
+    "timepoints": [
+      {
+        "value": 7,
+        "unit": "month"
+      },
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ],
+    "context": "approximately, after cardiac arrest"
+  },
+  "33069866": {
+    "timepoints": [
+      {
+        "value": 30,
+        "unit": "day"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "33109667": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "33310659": {
+    "timepoints": [
+      {
+        "value": 5.9,
+        "unit": "year"
+      }
+    ],
+    "context": "median follow-up"
+  },
+  "33485879": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "33524488": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "33571604": {
+    "timepoints": [
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "33887400": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "34166283": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "34212765": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "week"
+      }
+    ],
+    "context": "after the resuscitation attempt"
+  },
+  "34223295": {
+    "timepoints": [
+      {
+        "value": 63.9,
+        "unit": "month"
+      }
+    ],
+    "context": "mean time after cardiac arrest"
+  },
+  "34223307": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month",
+        "through": 66
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "34242735": {
+    "timepoints": [
+      {
+        "value": 14,
+        "unit": "month",
+        "through": 19
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "34271127": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "34302925": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "year"
+      },
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ]
+  },
+  "34380539": {
+    "timepoints": [
+      {
+        "value": 30,
+        "unit": "day"
+      },
+      {
+        "value": 1,
+        "unit": "year"
+      },
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ]
+  },
+  "34389455": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 6
+      },
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "34419126": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after resuscitation"
+  },
+  "34437997": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "34534164": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "year"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "34693481": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ]
+  },
+  "34856490": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "34951692": {
+    "timepoints": [
+      {
+        "value": 54.5,
+        "unit": "month"
+      }
+    ],
+    "context": "median follow-up"
+  },
+  "34958880": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "approximately, after cardiac arrest"
+  },
+  "34971720": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "year"
+      },
+      {
+        "value": 3,
+        "unit": "year"
+      },
+      {
+        "value": 5,
+        "unit": "year"
+      },
+      {
+        "value": 10,
+        "unit": "year"
+      },
+      {
+        "value": 15,
+        "unit": "year"
+      }
+    ],
+    "context": "survival outcomes reported in review"
+  },
+  "35253570": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "35434669": {
+    "timepoints": [
+      {
+        "value": 30,
+        "unit": "day"
+      },
+      {
+        "value": 180,
+        "unit": "day"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "35639383": {
+    "timepoints": [
+      {
+        "value": 21,
+        "unit": "year"
+      }
+    ],
+    "context": "maximum follow-up for registry outcomes"
+  },
+  "35766177": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after hospital discharge"
+  },
+  "35820755": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 6
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "35843406": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 3,
+        "unit": "year"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "35948889": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month"
+      },
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "36031166": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "year"
+      },
+      {
+        "value": 3,
+        "unit": "year"
+      }
+    ],
+    "context": "after hospital discharge"
+  },
+  "36078931": {
+    "timepoints": [
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ],
+    "context": "outcomes reported in review"
+  },
+  "36084805": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "36164471": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "36185035": {
+    "timepoints": [
+      {
+        "value": 2,
+        "unit": "week"
+      },
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "36193751": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 1,
+        "unit": "year"
+      },
+      {
+        "value": 3,
+        "unit": "year"
+      }
+    ],
+    "context": "after discharge"
+  },
+  "36240252": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "36299826": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "36402118": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after hospital discharge"
+  },
+  "36455704": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month",
+        "through": 24
+      },
+      {
+        "value": 25,
+        "unit": "month",
+        "through": 36
+      },
+      {
+        "value": 37,
+        "unit": "month",
+        "through": 48
+      },
+      {
+        "value": 49,
+        "unit": "month",
+        "through": 56
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "36758714": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ],
+    "context": "after discharge"
+  },
+  "36892781": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "year"
+      }
+    ],
+    "context": "mean time after cardiac arrest"
+  },
+  "36928241": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "36933881": {
+    "timepoints": [
+      {
+        "value": 5.6,
+        "unit": "year"
+      }
+    ],
+    "context": "median time after cardiac arrest"
+  },
+  "37043200": {
+    "timepoints": [
+      {
+        "value": 14,
+        "unit": "year"
+      }
+    ],
+    "context": "maximum follow-up for mortality"
+  },
+  "37056957": {
+    "timepoints": [
+      {
+        "value": 4.8,
+        "unit": "year"
+      }
+    ],
+    "context": "mean follow-up"
+  },
+  "37088268": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "37150395": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 6
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "37182824": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "37548968": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "37551457": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ]
+  },
+  "37633944": {
+    "timepoints": [
+      {
+        "value": 7,
+        "unit": "month"
+      }
+    ],
+    "context": "approximately, after the cardiac event"
+  },
+  "37662641": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "37671627": {
+    "timepoints": [
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ]
+  },
+  "37693335": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      },
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ],
+    "context": "after discharge"
+  },
+  "37703007": {
+    "timepoints": [
+      {
+        "value": 5.5,
+        "unit": "year"
+      }
+    ],
+    "context": "median time after cardiac arrest"
+  },
+  "37707973": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "week"
+      },
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after resuscitation"
+  },
+  "37797716": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ]
+  },
+  "37952576": {
+    "timepoints": [
+      {
+        "value": 2.5,
+        "unit": "year"
+      }
+    ],
+    "context": "median follow-up"
+  },
+  "38115364": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ]
+  },
+  "38292469": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 6
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "38533974": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "38657949": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "38685375": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "38719863": {
+    "timepoints": [
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ]
+  },
+  "38750785": {
+    "timepoints": [
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ],
+    "context": "post-arrest cost observation"
+  },
+  "38797387": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "week"
+      },
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "38871072": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 6
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "38873275": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "38950727": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "year",
+        "through": 5
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "38977010": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "year"
+      },
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "38996907": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ]
+  },
+  "39045091": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ]
+  },
+  "39094678": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month"
+      }
+    ],
+    "context": "after hospital discharge"
+  },
+  "39147306": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ]
+  },
+  "39174000": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 8,
+        "unit": "year"
+      }
+    ],
+    "context": "after cardiac arrest; long-term median"
+  },
+  "39274479": {
+    "timepoints": [
+      {
+        "value": 28.5,
+        "unit": "day"
+      }
+    ],
+    "context": "median time after cardiac arrest"
+  },
+  "39313699": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "39368797": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "39392629": {
+    "timepoints": [
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ]
+  },
+  "39445445": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "39449030": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "39482094": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month"
+      }
+    ],
+    "context": "approximately, after bereavement"
+  },
+  "39491610": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "39556393": {
+    "timepoints": [
+      {
+        "value": 30,
+        "unit": "day"
+      },
+      {
+        "value": 90,
+        "unit": "day"
+      }
+    ]
+  },
+  "39816674": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ]
+  },
+  "39970976": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 6
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "39990956": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month",
+        "through": 7
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "39999023": {
+    "timepoints": [
+      {
+        "value": 7,
+        "unit": "month"
+      }
+    ],
+    "context": "after the cardiac event"
+  },
+  "40008321": {
+    "timepoints": [
+      {
+        "value": 22,
+        "unit": "month"
+      }
+    ],
+    "context": "approximately, after cardiac arrest"
+  },
+  "40123988": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "40187545": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "40286873": {
+    "timepoints": [
+      {
+        "value": 6.9,
+        "unit": "year"
+      }
+    ],
+    "context": "mean time to quality-of-life assessment"
+  },
+  "40409672": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "40491773": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ]
+  },
+  "40495978": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ]
+  },
+  "40499675": {
+    "timepoints": [
+      {
+        "value": 5,
+        "unit": "year",
+        "through": 8
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "40517995": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ]
+  },
+  "40530409": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ]
+  },
+  "40557995": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "40561517": {
+    "timepoints": [
+      {
+        "value": 4,
+        "unit": "year",
+        "through": 8
+      },
+      {
+        "value": 8,
+        "unit": "year",
+        "through": 12
+      }
+    ],
+    "context": "time-since-arrest groups beyond 4 years"
+  },
+  "40567889": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "40997999": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "week",
+        "through": 8
+      },
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 36
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "41181996": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "41212202": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ]
+  },
+  "41297707": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "41308659": {
+    "timepoints": [
+      {
+        "value": 7,
+        "unit": "month"
+      }
+    ],
+    "context": "approximately, after the cardiac event"
+  },
+  "41343287": {
+    "timepoints": [
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "41499113": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 6
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "41571537": {
+    "timepoints": [
+      {
+        "value": 3,
+        "unit": "month",
+        "through": 6
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "41697682": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "month"
+      },
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ],
+    "context": "after randomisation"
+  },
+  "41953986": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      },
+      {
+        "value": 18,
+        "unit": "month"
+      },
+      {
+        "value": 24,
+        "unit": "month"
+      }
+    ]
+  },
+  "41967758": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "41974225": {
+    "timepoints": [
+      {
+        "value": 5.5,
+        "unit": "year"
+      }
+    ],
+    "context": "median follow-up"
+  },
+  "42000026": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      }
+    ],
+    "context": "after hospital discharge"
+  },
+  "42038943": {
+    "timepoints": [
+      {
+        "value": 30,
+        "unit": "day"
+      },
+      {
+        "value": 90,
+        "unit": "day"
+      }
+    ]
+  },
+  "42637214": {
+    "timepoints": [
+      {
+        "value": 6,
+        "unit": "month"
+      },
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ]
+  },
+  "42901371": {
+    "timepoints": [
+      {
+        "value": 12,
+        "unit": "month"
+      }
+    ],
+    "context": "after cardiac arrest"
+  },
+  "42960064": {
+    "timepoints": [
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ],
+    "context": "median time after ECPR"
+  },
+  "42971311": {
+    "timepoints": [
+      {
+        "value": 1,
+        "unit": "year"
+      },
+      {
+        "value": 5,
+        "unit": "year"
+      }
+    ]
+  }
+}

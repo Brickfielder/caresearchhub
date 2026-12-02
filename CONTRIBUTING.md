@@ -46,3 +46,30 @@ Thank you for helping expand the Cardiac Arrest Research Hub. This document expl
 ## Privacy
 
 The site does not collect visitor analytics. Do not introduce telemetry or third-party tracking without prior review.
+
+### Recovery-stage metadata
+
+The Evidence Database uses `data/paper-follow-up.json` for the Recovery stage filter. Entries
+are keyed by the paper's existing Hub ID and based on outcomes reported in its source
+(title, abstract, or full text). Example:
+
+```json
+{
+  "41697682": {
+    "timepoints": [
+      { "value": 1, "unit": "month" },
+      { "value": 6, "unit": "month" },
+      { "value": 24, "unit": "month" }
+    ],
+    "context": "after randomisation"
+  }
+}
+```
+
+Use `day`, `week`, `month` or `year`, and add `through` for the upper bound of a reported
+assessment window. Such windows match each stage they overlap. Keep separate visits as separate
+points and preserve the reference event in `context` when known (arrest, discharge, etc.).
+Specify if a value is a mean, median or maximum. Do not use participant age, recruitment dates,
+unmeasured endpoints, generic “long-term” wording, or a protocol's planned follow-up. If timing
+cannot be verified, leave the entry out; the paper remains available without this filter.
+Review this file when adding a paper with a reported follow-up or changing a paper's ID.

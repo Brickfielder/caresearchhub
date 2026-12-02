@@ -10,7 +10,7 @@ import {
 } from '~/utils/search';
 import type { Paper, SearchState } from '~/utils/types';
 import { getPaperUrl, truncateAuthors } from '~/utils/format';
-import { recoveryStages } from '~/utils/paperFacets';
+import { describePaperFollowUp, recoveryStages } from '~/utils/paperFacets';
 
 const useSearchState = (papers: Paper[]): [SearchState, (next: SearchState) => void] => {
   const defaults = useMemo(() => defaultSearchState(papers), [papers]);
@@ -37,10 +37,12 @@ const toggleValue = (values: string[], value: string): string[] =>
 
 interface PaperCardProps {
   paper: Paper;
+  showFollowUp: boolean;
 }
 
-const PaperCard = ({ paper }: PaperCardProps) => {
+const PaperCard = ({ paper, showFollowUp }: PaperCardProps) => {
   const { display, remaining } = truncateAuthors(paper.normalizedAuthors);
+  const followUp = showFollowUp ? describePaperFollowUp(paper) : undefined;
 
   return (
     <article
@@ -72,6 +74,9 @@ const PaperCard = ({ paper }: PaperCardProps) => {
           <span>{paper.year}</span>
         </div>
       </div>
+      {followUp && (
+        <p class="mt-3 text-sm text-slate-600 dark:text-slate-300">Follow-up: {followUp}</p>
+      )}
       <details class="paper-card-abstract mt-3 rounded-2xl border border-teal-100/80 bg-teal-50/40 p-3 transition open:shadow-sm dark:border-teal-900/40 dark:bg-teal-900/10">
         <summary class="flex cursor-pointer items-center justify-between text-sm font-semibold text-teal-700 transition hover:text-teal-800 dark:text-teal-200 dark:hover:text-teal-100">
           <span>Abstract</span>
@@ -181,31 +186,32 @@ export default function BrowseClient({ papers }: Props) {
     >
   ) => (
     <ul class="space-y-2">
-      {Object.entries(items)
-        .sort((a, b) => b[1] - a[1])
-        .map(([value, count]) => (
-          <li key={value}>
-            <label class="flex items-center justify-between gap-2 rounded-2xl border border-transparent px-2 py-1 text-sm text-slate-600 transition hover:border-teal-100 hover:bg-teal-50/60 dark:text-slate-300 dark:hover:border-teal-500/40 dark:hover:bg-teal-900/20">
-              <span class="flex items-center">
-                <input
-                  type="checkbox"
-                  class="mr-2 h-4 w-4 rounded border-slate-300 text-teal-600 focus:ring-teal-500 dark:border-slate-600 dark:bg-slate-800 dark:checked:bg-teal-500"
-                  checked={selected.includes(value)}
-                  onChange={() =>
-                    setState({
-                      ...state,
-                      [key]: toggleValue(selected, value)
-                    })
-                  }
-                />
-                {key === 'recoveryStages'
-                  ? recoveryStages.find(([stage]) => stage === value)?.[1]
-                  : value}
-              </span>
-              <span class="text-xs font-semibold text-slate-400 dark:text-slate-500">{count}</span>
-            </label>
-          </li>
-        ))}
+      {(key === 'recoveryStages'
+        ? recoveryStages.map(([stage]): [string, number] => [stage, items[stage] ?? 0])
+        : Object.entries(items).sort((a, b) => b[1] - a[1])
+      ).map(([value, count]) => (
+        <li key={value}>
+          <label class="flex items-center justify-between gap-2 rounded-2xl border border-transparent px-2 py-1 text-sm text-slate-600 transition hover:border-teal-100 hover:bg-teal-50/60 dark:text-slate-300 dark:hover:border-teal-500/40 dark:hover:bg-teal-900/20">
+            <span class="flex items-center">
+              <input
+                type="checkbox"
+                class="mr-2 h-4 w-4 rounded border-slate-300 text-teal-600 focus:ring-teal-500 dark:border-slate-600 dark:bg-slate-800 dark:checked:bg-teal-500"
+                checked={selected.includes(value)}
+                onChange={() =>
+                  setState({
+                    ...state,
+                    [key]: toggleValue(selected, value)
+                  })
+                }
+              />
+              {key === 'recoveryStages'
+                ? recoveryStages.find(([stage]) => stage === value)?.[1]
+                : value}
+            </span>
+            <span class="text-xs font-semibold text-slate-400 dark:text-slate-500">{count}</span>
+          </label>
+        </li>
+      ))}
     </ul>
   );
 
@@ -321,6 +327,10 @@ export default function BrowseClient({ papers }: Props) {
             </FacetSection>
 
             <FacetSection title="Recovery stage">
+              <p class="mb-2 text-xs text-slate-600 dark:text-slate-300">
+                Matches checked, reported follow-up. A study may span more than one stage. Papers
+                with unverified timing are only shown when no stage is selected.
+              </p>
               {buildFacetList(facets.recoveryStages, state.recoveryStages, 'recoveryStages')}
             </FacetSection>
 
@@ -354,7 +364,11 @@ export default function BrowseClient({ papers }: Props) {
           </div>
           <div class="space-y-4">
             {visiblePapers.map((paper) => (
-              <PaperCard key={paper.id} paper={paper} />
+              <PaperCard
+                key={paper.id}
+                paper={paper}
+                showFollowUp={state.recoveryStages.length > 0}
+              />
             ))}
           </div>
         </section>
