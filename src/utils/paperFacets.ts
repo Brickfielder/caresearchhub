@@ -1,3 +1,4 @@
+import followUp from '../../data/paper-follow-up.json';
 import type { Paper } from './types';
 
 export const studyDesigns = [
@@ -75,24 +76,49 @@ export const classifyPopulations = (paper: Paper): string[] => {
   });
 };
 
-export const classifyRecoveryStages = (paper: Paper): string[] => {
-  const text = paperText(paper);
-  const stages = new Set<string>();
-  const timePattern =
-    /\b((?:\d+(?:\.\d+)?\s*(?:(?:,|and|to|–|-)\s*)?)+)\s*(weeks?|months?|mos\.?|years?|yrs\.?)\b/g;
+type FollowUpUnit = 'day' | 'week' | 'month' | 'year';
+type FollowUpTime = { value: number; unit: FollowUpUnit; through?: number };
+type FollowUp = { timepoints: FollowUpTime[]; context?: string };
+type RecoveryStage = (typeof recoveryStages)[number][0];
 
-  for (const match of text.matchAll(timePattern)) {
-    const values = match[1].match(/\d+(?:\.\d+)?/g) ?? [];
-    const unit = match[2];
-    values.forEach((rawValue) => {
-      let months = Number(rawValue);
-      if (unit.startsWith('week')) months /= 4.35;
-      if (unit.startsWith('year') || unit.startsWith('yr')) months *= 12;
-      stages.add(months <= 3 ? 'early' : months <= 12 ? 'medium' : 'long');
-    });
-  }
+const followUpById = followUp as Readonly<Record<string, FollowUp | undefined>>;
 
-  if (/\bearly[- ]phase|\bacute\b|post-discharge|short[- ]term/.test(text)) stages.add('early');
-  if (/\blong[- ]term|several years|chronic/.test(text)) stages.add('long');
-  return recoveryStages.map(([value]) => value).filter((value) => stages.has(value));
+export const getPaperFollowUp = (paper: Pick<Paper, 'id'>): FollowUp | undefined =>
+  Object.hasOwn(followUpById, paper.id) ? followUpById[paper.id] : undefined;
+
+const monthsPerUnit: Record<FollowUpUnit, number> = {
+  day: 12 / 365,
+  week: (7 * 12) / 365,
+  month: 1,
+  year: 12
+};
+
+export const classifyFollowUpTime = ({ value, unit, through = value }: FollowUpTime) => {
+  const first = value * monthsPerUnit[unit];
+  const last = through * monthsPerUnit[unit];
+  // Reported windows can intersect multiple stages; discrete visits are matched separately.
+  return recoveryStages
+    .map(([stage]) => stage)
+    .filter((stage) =>
+      stage === 'early' ? first <= 3 : stage === 'medium' ? last > 3 && first <= 12 : last > 12
+    );
+};
+
+export const classifyRecoveryStages = (paper: Paper): RecoveryStage[] => {
+  const stages = new Set(getPaperFollowUp(paper)?.timepoints.flatMap(classifyFollowUpTime));
+  return recoveryStages.map(([stage]) => stage).filter((stage) => stages.has(stage));
+};
+
+export const describePaperFollowUp = (paper: Paper): string | undefined => {
+  const followUp = getPaperFollowUp(paper);
+  if (!followUp) return undefined;
+
+  const times = followUp.timepoints
+    .map(({ value, unit, through }) =>
+      through !== undefined
+        ? `${value}–${through} ${unit}s`
+        : `${value} ${unit}${value === 1 ? '' : 's'}`
+    )
+    .join(', ');
+  return followUp.context ? `${times} (${followUp.context})` : times;
 };

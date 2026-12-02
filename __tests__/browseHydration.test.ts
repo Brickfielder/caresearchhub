@@ -73,3 +73,30 @@ test.each(['?q=cognition', '?quick=Caregiver', '?domain=Psychological', ''])(
     }
   }
 );
+
+test('selecting long-term recovery excludes age-only and early-only matches', async () => {
+  window.history.replaceState({}, '', '/browse/');
+  const container = document.createElement('div');
+  container.innerHTML = renderToString(h(BrowseClient, { papers: dataset }));
+  document.body.append(container);
+  try {
+    await act(() => hydrate(h(BrowseClient, { papers: dataset }), container));
+    const longTerm = [...container.querySelectorAll('label')].find((label) =>
+      label.textContent?.includes('Long term (>12 months)')
+    );
+    await act(() => longTerm!.querySelector('input')!.click());
+    const results = [...container.querySelectorAll<HTMLAnchorElement>('.paper-card-title a')];
+    const hrefs = results.map((link) => link.getAttribute('href'));
+    expect(hrefs).toContain('/paper/41697682');
+    expect(hrefs).not.toContain('/paper/42191078');
+    expect(hrefs).not.toContain('/paper/10.1016%2Fj.resplu.2025.101209');
+    expect(
+      results.find((link) => link.getAttribute('href') === '/paper/41697682')?.closest('article')
+        ?.textContent
+    ).toContain('Follow-up: 1 month, 6 months, 24 months (after randomisation)');
+    expect(new URL(window.location.href).searchParams.get('recovery')).toBe('long');
+  } finally {
+    render(null, container);
+    container.remove();
+  }
+});
