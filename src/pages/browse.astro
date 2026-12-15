@@ -1,4 +1,5 @@
 ---
+import { relatedIndices } from '~/utils/related';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BrowseClient from '../components/browse/BrowseClient.tsx';
 import papers from '../../data/papers.normalized.json';
@@ -11,14 +12,7 @@ const typedPapers = papers as Paper[];
   title="Search papers"
   description="Searchable repository of cardiac arrest survivorship literature"
 >
-  <section class="browse-hero">
-    <div>
-      <h1>Browse the evidence base</h1>
-      <p>Search, filter, and share</p>
-    </div>
-  </section>
-
-  <section id="papers" class="browse-page-workspace">
-    <BrowseClient client:load papers={typedPapers} />
+  <section id="papers" class="evidence-page">
+    <BrowseClient client:load papers={typedPapers} recommendations={relatedIndices(typedPapers)} />
   </section>
 </BaseLayout>

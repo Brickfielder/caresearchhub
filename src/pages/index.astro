@@ -1,4 +1,5 @@
 ---
+import AbstractText from '~/components/AbstractText';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeSearchClient from '../components/HomeSearchClient.tsx';
 import papers from '../../data/papers.normalized.json';
@@ -96,7 +97,7 @@ const primarySource = (paper: Paper) => paper.links.pubmed ?? paper.links.doi ??
                 <span>Read abstract</span>
                 <span>Hide abstract</span>
               </summary>
-              <p>{paper.abstract || 'Abstract unavailable in the repository.'}</p>
+              <AbstractText text={paper.abstract} prefix={`recent-${paper.id}`} />
             </details>
             <div class="publication-links">
               <a href={getPaperUrl(paper)}>View paper</a>
