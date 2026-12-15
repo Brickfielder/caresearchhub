@@ -36,6 +36,9 @@ const useSearchState = (papers: Paper[]): [SearchState, (next: SearchState) => v
 const toggleValue = (values: string[], value: string): string[] =>
   values.includes(value) ? values.filter((v) => v !== value) : [...values, value];
 
+const sources = ({ links }: Paper) =>
+  Object.entries({ PubMed: links.pubmed, DOI: links.doi, PMC: links.pmc });
+
 const FacetSection = ({
   title,
   children,
@@ -252,22 +255,27 @@ export default function BrowseClient({ papers, recommendations }: Props) {
               <small>Relevance, then year</small>
             </div>
             {visiblePapers.map((p) => (
-              <button
-                key={p.id}
-                class="result-row"
-                aria-pressed={current.id === p.id}
-                onClick={() => {
-                  choose(p.id);
-                  setReading(true);
-                  requestAnimationFrame(() =>
-                    document.getElementById('paper-reader')?.focus({ preventScroll: true })
-                  );
-                }}
-              >
+              <article key={p.id} class="paper-card result-row" data-selected={current.id === p.id}>
                 <span>
                   {p.journal} · {p.year}
                 </span>
-                <strong>{p.title}</strong>
+                <h2 class="paper-card-title">
+                  <a
+                    href={getPaperUrl(p)}
+                    aria-current={current.id === p.id ? 'true' : undefined}
+                    onClick={(event) => {
+                      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                      event.preventDefault();
+                      choose(p.id);
+                      setReading(true);
+                      requestAnimationFrame(() =>
+                        document.getElementById('paper-reader')?.focus({ preventScroll: true })
+                      );
+                    }}
+                  >
+                    {p.title}
+                  </a>
+                </h2>
                 <small>
                   {p.normalizedAuthors[0]}
                   {p.normalizedAuthors.length > 1 && ' et al.'}
@@ -275,7 +283,17 @@ export default function BrowseClient({ papers, recommendations }: Props) {
                 {state.recoveryStages.length > 0 && describePaperFollowUp(p) && (
                   <small>Follow-up: {describePaperFollowUp(p)}</small>
                 )}
-              </button>
+                <div class="row-links">
+                  {sources(p).map(
+                    ([name, href]) =>
+                      href && (
+                        <a key={name} href={href} target="_blank" rel="noreferrer">
+                          {name}
+                        </a>
+                      )
+                  )}
+                </div>
+              </article>
             ))}
           </section>
           <article id="paper-reader" tabIndex={-1} key={current.id} aria-label={current.title}>
@@ -286,7 +304,7 @@ export default function BrowseClient({ papers, recommendations }: Props) {
                   setReading(false);
                   requestAnimationFrame(() =>
                     document
-                      .querySelector<HTMLButtonElement>('.result-row[aria-pressed=true]')
+                      .querySelector<HTMLAnchorElement>('.result-row a[aria-current]')
                       ?.focus()
                   );
                 }}
