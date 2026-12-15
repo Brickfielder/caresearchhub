@@ -4,7 +4,8 @@ export interface Part {
 }
 
 // Only use explicit source labels. Never infer a section from its prose.
-const label = /(?:^|\n|[.!?]\s+)([ \t]*)(background and aims?|background|introduction|objectives?|aims?|purpose|methods? and results|materials and methods|patients and methods|methods?|design|setting|participants|main outcome measures|results?|findings|discussion|conclusions? and relevance|conclusions?|interpretation|trial registration|funding|source)(?:[ \t]*:|[ \t]*(?=\r?\n))/gi;
+const label =
+  /(?:^|\n|[.!?]\s+)([ \t]*)(background and aims?|background|introduction|objectives?|aims?|purpose|methods? and results|materials and methods|patients and methods|methods?|design|setting|participants|main outcome measures|results?|findings|discussion|conclusions? and relevance|conclusions?|interpretation|trial registration|funding|source)(?:[ \t]*:|[ \t]*(?=\r?\n))/gi;
 
 export function sections(text: string): Part[] {
   const parts: Part[] = [];
@@ -17,8 +18,12 @@ export function sections(text: string): Part[] {
   for (const match of text.matchAll(label)) {
     const name = match[2];
     const offset = match.index! + match[0].lastIndexOf(name);
-    if (offset && !/^[ \t]*$/.test(text.slice(text.lastIndexOf('\n', offset - 1) + 1, offset)) &&
-        (!match[0].endsWith(':') || /^[a-z]/.test(name))) continue;
+    if (
+      offset &&
+      !/^[ \t]*$/.test(text.slice(text.lastIndexOf('\n', offset - 1) + 1, offset)) &&
+      (!match[0].endsWith(':') || /^[a-z]/.test(name))
+    )
+      continue;
     append(offset);
     title = name === name.toUpperCase() ? name[0] + name.slice(1).toLowerCase() : name;
     start = match.index! + match[0].length;

@@ -24,15 +24,26 @@ export function relatedIndices(papers: Paper[]): number[][] {
   return vectors.map((vector, i) => {
     const scores = vectors.map((other, j) => {
       let score = 0;
-      if (i !== j) vector.forEach((weight, token) => {
-        score += weight * (other.get(token) ?? 0);
-      });
+      if (i !== j)
+        vector.forEach((weight, token) => {
+          score += weight * (other.get(token) ?? 0);
+        });
       return { j, score };
     });
-    const best = scores.filter(s => s.score > 0.05).sort((a,b) => b.score - a.score)
-      .slice(0, 4).map(s => s.j);
+    const best = scores
+      .filter((s) => s.score > 0.05)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 4)
+      .map((s) => s.j);
     if (best.length) return best;
-    return scores.filter(({ j }) => i !== j && Math.abs(papers[i].year - papers[j].year) <= 2 &&
-      papers[i].domains?.some(d => papers[j].domains?.includes(d))).slice(0, 4).map(s => s.j);
+    return scores
+      .filter(
+        ({ j }) =>
+          i !== j &&
+          Math.abs(papers[i].year - papers[j].year) <= 2 &&
+          papers[i].domains?.some((d) => papers[j].domains?.includes(d))
+      )
+      .slice(0, 4)
+      .map((s) => s.j);
   });
 }

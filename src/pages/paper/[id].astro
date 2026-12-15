@@ -22,7 +22,7 @@ if (!paper) {
   throw Astro.response(null, { status: 404, statusText: 'Paper not found' });
 }
 
-const related = (Astro.props.indices as number[]).map(i => typedPapers[i]);
+const related = (Astro.props.indices as number[]).map((i) => typedPapers[i]);
 
 const makeCitation = (style: 'apa' | 'vancouver') => {
   const authors = paper.normalizedAuthors.join(style === 'apa' ? ', ' : ', ');
