@@ -66,4 +66,4 @@ export const getEventsOpportunitiesUrl = (): string =>
 export const getSiteUrl = (path = ''): string => joinUrl(SITE_BASE_URL, path);
 export const getPaperSlug = (paperId: string): string => encodePaperId(paperId);
 export const getPaperPermalink = (paperId: string): string =>
-  joinUrl(SITE_BASE_URL, `paper/${getPaperSlug(paperId)}`);
+  joinUrl(SITE_BASE_URL, `browse/?paper=${encodeURIComponent(paperId)}`);
