@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Ongoing survivorship studies",
-    "updated_at": "2026-04-17"
+    "updated_at": "2026-12-22"
   },
   "studies": [
     {
@@ -338,6 +338,44 @@
         "protocol": "",
         "registry": "",
         "study_page": "https://www.mdpi.com/2077-0383/14/11/3631",
+        "lay_summary": ""
+      }
+    },
+    {
+      "id": "lica",
+      "short_name": "LiCA",
+      "name": "LiCA – Life after Cardiac Arrest",
+      "status": "Feasibility evaluation / national RCT planned",
+      "countries": [
+        "Denmark"
+      ],
+      "setting": [
+        "Post-discharge",
+        "Hospital outpatient follow-up"
+      ],
+      "population": "Out-of-hospital cardiac arrest survivors and their relatives",
+      "focus": [
+        "Cognitive difficulties",
+        "Mental fatigue",
+        "Emotional distress",
+        "Family support",
+        "Health economics"
+      ],
+      "design": "Multi-stage intervention development and two-centre feasibility study; national randomized controlled trial planned",
+      "intervention": "Structured, nurse-led outpatient follow-up with screening-guided support for cognitive difficulties, mental fatigue and emotional distress, and support for relatives",
+      "comparator": "Usual follow-up (planned RCT)",
+      "follow_up": "Feasibility outcomes; definitive RCT follow-up schedule not yet verified",
+      "tags": [
+        "Survivor",
+        "Co-survivor",
+        "Feasibility",
+        "Rehabilitation",
+        "Follow-up"
+      ],
+      "links": {
+        "protocol": "",
+        "registry": "",
+        "study_page": "https://ouh.dk/forskning-og-innovation/om-forskningen/forskningsformidling/forsknings-og-innovationsnyheder/skal-forbedre-livet-efter-hjertestop-sygeplejerske-fra-ouh-far-7-5-millioner-til-stort-forskningsprojekt",
         "lay_summary": ""
       }
     }
