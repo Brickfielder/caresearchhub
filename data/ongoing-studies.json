@@ -84,7 +84,7 @@
       "id": "v-care",
       "short_name": "V-CARE",
       "name": "V-CARE – Virtual care after resuscitation",
-      "status": "Pilot RCT – ongoing",
+      "status": "Pilot RCT – recruitment complete",
       "countries": [
         "UK",
         "Sweden"
@@ -111,7 +111,7 @@
       ],
       "links": {
         "protocol": "https://pubmed.ncbi.nlm.nih.gov/40648804/",
-        "registry": "",
+        "registry": "https://clinicaltrials.gov/study/NCT07498764",
         "study_page": "https://stepcare.org/substudies/substudy/v-care-virtual-care-after-resuscitation",
         "lay_summary": ""
       }
@@ -154,8 +154,8 @@
     {
       "id": "caressf",
       "short_name": "CARESSf",
-      "name": "CARESSf – Community-based Aftercare and Rehabilitation for Cardiac Arrest Survivors and Families",
-      "status": "Feasibility study – in set-up / early delivery",
+      "name": "CARESSf – Cardiac Arrest Recovery Enablement and Supported Self-management (feasibility study)",
+      "status": "Interim feasibility findings presented (ERC 2026)",
       "countries": [
         "UK"
       ],
@@ -171,10 +171,10 @@
         "Exercise",
         "Family support"
       ],
-      "design": "Mixed-methods feasibility study",
-      "intervention": "Early online one-to-one and group education, exercise and support pathway for survivors and co-survivors",
-      "comparator": "Standard care",
-      "follow_up": "Feasibility outcomes over the early recovery period",
+      "design": "Multicentre single-arm feasibility study with embedded process evaluation",
+      "intervention": "Online individual goal-setting and group psychosocial support for survivors and co-survivors; supervised group exercise for survivors only",
+      "comparator": "None (single-arm feasibility study; future RCT planned)",
+      "follow_up": "Baseline (week 0) and post-intervention (week 11) feasibility and exploratory outcomes",
       "tags": [
         "Survivor",
         "Co-survivor",
@@ -183,7 +183,7 @@
       ],
       "links": {
         "protocol": "https://doi.org/10.1016/j.resplu.2026.101270",
-        "registry": "",
+        "registry": "https://www.isrctn.com/ISRCTN16382742",
         "study_page": "",
         "lay_summary": "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/caressf-v11/"
       }
@@ -230,7 +230,7 @@
       "id": "effects-of-an-online-support-programme-for-cardiac-arrest-survivors-cardis",
       "short_name": "CARDIS",
       "name": "Effects of an Online Support Programme for Cardiac Arrest Survivors (CARDIS)",
-      "status": "Not yet recruiting",
+      "status": "Enrolling by invitation",
       "countries": [
         "Sweden"
       ],
@@ -261,8 +261,8 @@
       ],
       "links": {
         "protocol": "https://doi.org/10.1016/j.resplu.2026.101235",
-        "registry": "https://ichgcp.net/clinical-trials-registry/NCT07240714",
-        "study_page": "https://ctv.veeva.com/study/effects-of-an-online-support-programme-for-cardiac-arrest-survivors",
+        "registry": "https://clinicaltrials.gov/study/NCT07240714",
+        "study_page": "https://cardis.se/",
         "lay_summary": ""
       }
     },
