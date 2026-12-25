@@ -2530,6 +2530,50 @@
     "isAbstractTruncated": false
   },
   {
+    "id": "43153956",
+    "pmid": "43153956",
+    "doi": "10.1016/j.genhosppsych.2026.11.008",
+    "title": "Multidisciplinary post-intensive care follow-up for cardiac arrest survivors: A mixed-methods evaluation of feasibility, acceptability, and early psychological recovery.",
+    "authors": [
+      "George E Sayde",
+      "Nicholas Pek",
+      "Danielle A Rojas",
+      "Peter A Shapiro",
+      "Ian M Kronish",
+      "Sachin Agarwal"
+    ],
+    "journal": "General hospital psychiatry",
+    "year": 2026,
+    "date": "2026-11-27",
+    "abstract": "INTRODUCTION: Post-intensive care unit (ICU) clinics have been evaluated in heterogeneous populations with mixed results. Cardiac arrest survivors face distinctive burdens of near-death experience, cardiac-specific fears, and caregiver distress. We evaluated a post-ICU clinic designed for this population.\nMETHODS: Retrospective mixed-methods evaluation of a multidisciplinary post-ICU clinic at an urban academic medical center. Adult cardiac arrest survivors were enrolled before discharge and offered visits at 1, 3, and 6 months. Outcomes included retention, implementation measures, interventions delivered, and psychological symptoms through 12 months, compared with a propensity-matched (2:1) cohort of non-attending survivors. Semi-structured interviews were analyzed using thematic content analysis.\nRESULTS: Of 37 eligible patients, 20 enrolled (54.1%); 16 (80.0%) completed all three visits. Acceptability, feasibility, and appropriateness ratings were ≥ 4.60 of 5. All participants received psychoeducation and structured illness review; 55.6% required medication adjustment, 44.4% primary care coordination, and 27.8% mental health referrals. Compared with matched controls, post-traumatic stress symptoms did not differ at 6 months but were lower among clinic participants at 12 months (β = -3.86, 95% CI -7.02 to -0.69, p = 0.02). Cardiac anxiety did not differ significantly at either timepoint. Among 345 interview responses, themes included physical symptom burden, distorted memory requiring family-mediated reconstruction, recovery defined by restored function and role, fear-driven behavioral restriction, and absent recovery benchmarks.\nCONCLUSIONS: A cardiac arrest-specific post-ICU clinic was feasible, highly acceptable, and addressed transitional care needs that routine follow-up did not. In an exploratory comparison, clinic participants had lower 12-month post-traumatic stress symptoms, supporting a randomized clinical trial.",
+    "links": {
+      "doi": "https://doi.org/10.1016/j.genhosppsych.2026.11.008",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43153956",
+      "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13863189"
+    },
+    "flags": {
+      "open_access": true,
+      "has_fulltext": true
+    },
+    "pmcid": "PMC13863189",
+    "country": "United States of America",
+    "design": "Mixed methods",
+    "domains": [
+      "Psychological",
+      "Caregiver"
+    ],
+    "setting": "Mixed",
+    "normalizedAuthors": [
+      "Sayde GE",
+      "Pek N",
+      "Rojas DA",
+      "Shapiro PA",
+      "Kronish IM",
+      "Agarwal S"
+    ],
+    "isAbstractTruncated": false
+  },
+  {
     "id": "10.1016/j.jpainsymman.2026.04.454",
     "doi": "10.1016/j.jpainsymman.2026.04.454",
     "title": "Navigating the Aftermath: Parent Reflections on Care After Out-of-Hospital Cardiac Arrest",
